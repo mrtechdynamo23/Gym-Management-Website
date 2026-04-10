@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Xonther — Gym & Fitness Club</title>
+  <meta name="description" content="Xonther — Join the best gym in town. Personal training, group classes, nutrition guidance, and a welcoming community." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#ff5a5f;
+      --dark:#0f1724;
+      --muted:#6b7280;
+      --card:#0b1220;
+      --glass: rgba(255,255,255,0.06);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#071021 0%, #071a2a 100%);color:#e6eef8}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo .mark{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#f09a4a);display:flex;align-items:center;justify-content:center;font-weight:800;color:white}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .cta{background:var(--accent);padding:10px 16px;border-radius:10px;color:white;text-decoration:none;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:28px}
+    .hero .eyebrow{display:inline-block;padding:6px 12px;background:var(--glass);border-radius:999px;color:var(--accent);font-weight:700}
+    .hero h1{font-size:40px;margin:10px 0 8px}
+    .hero p{color:var(--muted);line-height:1.5}
+    .hero .actions{display:flex;gap:12px;margin-top:18px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:16px;box-shadow:0 6px 30px rgba(3,7,18,0.6)}
+
+    /* Quick stats */
+    .stats{display:flex;gap:12px;margin-top:18px}
+    .stat{flex:1;text-align:center}
+    .stat h3{margin:0;font-size:20px}
+    .stat p{margin:6px 0 0;color:var(--muted)}
+
+    /* Features / About */
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+    .feature{padding:18px;border-radius:12px;background:transparent;border:1px solid rgba(255,255,255,0.03)}
+    .feature h4{margin:6px 0}
+
+    /* Trainers */
+    .trainers{display:flex;gap:12px;margin-top:18px}
+    .trainer{flex:1;padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));text-align:center}
+    .trainer img{width:88px;height:88px;border-radius:999px;object-fit:cover;border:3px solid rgba(255,255,255,0.04)}
+
+    /* Pricing */
+    .pricing{display:flex;gap:12px;margin-top:22px}
+    .plan{flex:1;padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03)}
+    .plan h3{margin-top:0}
+    .plan ul{margin:8px 0 0;padding-left:18px;color:var(--muted)}
+
+    /* Contact / Join form */
+    .join{display:grid;grid-template-columns:1fr 340px;gap:18px;margin-top:26px;align-items:start}
+    form label{display:block;font-size:13px;margin-bottom:6px;color:var(--muted)}
+    form input, form select, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    form button{margin-top:10px;padding:10px 12px;border-radius:8px;border:0;background:var(--accent);font-weight:700;color:white}
+
+    footer{margin-top:42px;color:var(--muted);text-align:center;padding-bottom:40px}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .join{grid-template-columns:1fr}
+      .features{grid-template-columns:repeat(2,1fr)}
+      nav{display:none}
+    }
+    @media (max-width:520px){
+      .features{grid-template-columns:1fr}
+      .hero h1{font-size:28px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="mark">X</div>
+        <div>
+          <div style="font-weight:800">Xonther</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:2px">Gym & Fitness Club</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#classes">Classes</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#pricing">Pricing</a>
+        <a class="cta" href="#join">Join</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <span class="eyebrow">New — 30 day trial</span>
+          <h1>Get stronger, leaner, and healthier with Xonther.</h1>
+          <p>Personal trainers, small-group classes, nutrition coaching and on-demand workouts — all in a friendly, results-driven environment. Join us and discover a fitness routine that sticks.</p>
+          <div class="actions">
+            <a class="cta" href="#join">Start Free Trial</a>
+            <a href="#classes" style="background:transparent;color:var(--muted);padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:700;border:1px solid rgba(255,255,255,0.03)">View Classes</a>
+          </div>
+
+          <div class="stats">
+            <div class="stat card">
+              <h3>150+</h3>
+              <p>Active Members</p>
+            </div>
+            <div class="stat card">
+              <h3>20</h3>
+              <p>Weekly Classes</p>
+            </div>
+            <div class="stat card">
+              <h3>10</h3>
+              <p>Top Trainers</p>
+            </div>
+          </div>
+
+          <div class="features">
+            <div class="feature">
+              <strong>Personal Training</strong>
+              <p style="color:var(--muted);margin-top:6px">One-on-one plans adapted to your goals and experience.</p>
+            </div>
+            <div class="feature">
+              <strong>Group Classes</strong>
+              <p style="color:var(--muted);margin-top:6px">High energy sessions — HIIT, Strength, Yoga and Mobility.</p>
+            </div>
+            <div class="feature">
+              <strong>Nutrition</strong>
+              <p style="color:var(--muted);margin-top:6px">Practical, sustainable eating plans — no fad diets.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card" style="padding:20px">
+          <h3>Today's Class</h3>
+          <p style="color:var(--muted)">5:30 PM — Strength & Conditioning with Priya</p>
+          <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03);margin:12px 0">
+          <h4>Open Gym Hours</h4>
+          <p style="color:var(--muted);margin:6px 0">6:00 AM — 10:00 PM (Mon — Sat)</p>
+          <div style="margin-top:12px">
+            <a class="cta" href="#join" style="display:block;text-align:center">Book a Visit</a>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about" style="margin-top:26px">
+        <div class="card" style="padding:18px">
+          <h2 style="margin-top:0">About Xonther</h2>
+          <p style="color:var(--muted)">Xonther was founded to make fitness approachable and effective for busy people. We focus on evidence-based training, community support, and programs that fit into your life. Whether you're a beginner or a seasoned athlete, we'll help you find a plan that works.</p>
+        </div>
+      </section>
+
+      <section id="classes" style="margin-top:22px">
+        <h2>Popular Classes</h2>
+        <div class="trainers">
+          <div class="trainer card">
+            <img src="https://images.unsplash.com/photo-1571019613914-85f342c38b6f?auto=format&fit=crop&w=800&q=60" alt="class">
+            <h4 style="margin-bottom:6px">HIIT Blast</h4>
+            <p style="color:var(--muted)">30–45 minute calorie-torching intervals.</p>
+          </div>
+          <div class="trainer card">
+            <img src="https://images.unsplash.com/photo-1554284126-aa88f22d8a17?auto=format&fit=crop&w=800&q=60" alt="class">
+            <h4 style="margin-bottom:6px">Strength</h4>
+            <p style="color:var(--muted)">Barbell and bodyweight strength progression.</p>
+          </div>
+          <div class="trainer card">
+            <img src="https://images.unsplash.com/photo-1556828233-36526b7e9f1d?auto=format&fit=crop&w=800&q=60" alt="class">
+            <h4 style="margin-bottom:6px">Yoga & Mobility</h4>
+            <p style="color:var(--muted)">Restore, lengthen, and move better.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="trainers" style="margin-top:22px">
+        <h2>Meet Our Trainers</h2>
+        <div class="trainers">
+          <div class="trainer">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=60" alt="Priya">
+            <h4>Priya Sharma</h4>
+            <p style="color:var(--muted)">Strength & Conditioning Coach</p>
+          </div>
+          <div class="trainer">
+            <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=800&q=60" alt="Arjun">
+            <h4>Arjun Patel</h4>
+            <p style="color:var(--muted)">Functional Movement Specialist</p>
+          </div>
+          <div class="trainer">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=60" alt="Meera">
+            <h4>Meera Iyer</h4>
+            <p style="color:var(--muted)">Yoga & Mobility</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" style="margin-top:22px">
+        <h2>Pricing</h2>
+        <div class="pricing">
+          <div class="plan card">
+            <h3>Monthly</h3>
+            <strong style="font-size:22px">₹1,999</strong>
+            <ul>
+              <li>Unlimited gym access</li>
+              <li>5 classes/month</li>
+              <li>One free assessment</li>
+            </ul>
+            <div style="margin-top:10px"><button>Choose Monthly</button></div>
+          </div>
+          <div class="plan card">
+            <h3>Quarterly</h3>
+            <strong style="font-size:22px">₹5,499</strong>
+            <ul>
+              <li>Unlimited access</li>
+              <li>15 classes/quarter</li>
+              <li>2 assessments</li>
+            </ul>
+            <div style="margin-top:10px"><button>Choose Quarterly</button></div>
+          </div>
+          <div class="plan card">
+            <h3>Annual</h3>
+            <strong style="font-size:22px">₹19,999</strong>
+            <ul>
+              <li>Best value</li>
+              <li>Priority booking</li>
+              <li>4 free assessments</li>
+            </ul>
+            <div style="margin-top:10px"><button>Choose Annual</button></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="join" class="join">
+        <div>
+          <h2>Join Xonther</h2>
+          <p style="color:var(--muted)">Sign up for a free trial or book a visit. We’ll follow up to confirm your time.</p>
+
+          <div class="card" style="margin-top:12px;padding:16px">
+            <form id="joinForm">
+              <label for="name">Full name</label>
+              <input id="name" name="name" placeholder="Jane Doe" required />
+
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" placeholder="+91 98765 43210" />
+
+              <label for="goal">Main goal</label>
+              <select id="goal" name="goal">
+                <option>Lose weight</option>
+                <option>Build muscle</option>
+                <option>Improve mobility</option>
+                <option>General fitness</option>
+              </select>
+
+              <button type="submit">Request Free Trial</button>
+              <p id="formMsg" style="margin-top:8px;color:var(--muted)"></p>
+            </form>
+          </div>
+        </div>
+
+        <aside class="card" style="padding:18px">
+          <h3>Visit Us</h3>
+          <p style="color:var(--muted)">123 Fitness Street, Chennai, Tamil Nadu</p>
+          <p style="color:var(--muted)">Mon–Sat: 6:00 AM — 10:00 PM</p>
+          <div style="margin-top:10px">
+            <!-- Placeholder map image. Replace with embedded Google Map iframe if desired. -->
+            <img src="https://images.unsplash.com/photo-1526401485004-efdb5f6f3f8e?auto=format&fit=crop&w=800&q=60" style="width:100%;border-radius:10px;" alt="map placeholder">
+          </div>
+        </aside>
+      </section>
+
+    </main>
+
+    <footer>
+      <div style="opacity:0.8">© <span id="year"></span> Xonther. Built with sweat and science.</div>
+    </footer>
+  </div>
+
+  <script>
+    // small interactivity: handle form (demo only)
+    document.getElementById('year').innerText = new Date().getFullYear();
+
+    const form = document.getElementById('joinForm');
+    const formMsg = document.getElementById('formMsg');
+    form.addEventListener('submit', (e)=>{
+      e.preventDefault();
+      const data = {
+        name: form.name.value.trim(),
+        email: form.email.value.trim(),
+        phone: form.phone.value.trim(),
+        goal: form.goal.value
+      };
+
+      // For production, replace this with a fetch POST to your backend
+      console.log('join request', data);
+      formMsg.style.color = 'lightgreen';
+      formMsg.innerText = 'Thanks ' + data.name.split(' ')[0] + '! We received your request and will contact you soon.';
+      form.reset();
+
+      // optional visual confirmation
+      setTimeout(()=> formMsg.innerText = '', 7000);
+    });
+  </script>
+</body>
+</html>
